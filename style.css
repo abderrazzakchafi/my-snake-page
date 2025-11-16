@@ -1,0 +1,87 @@
+/* ===== GLOBAL ===== */
+body {
+  background-color: #f7f8fc;
+  margin: 0;
+  padding: 40px 0;
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: white;
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+/* ===== TITLE ===== */
+.card h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #4f46e5;
+}
+
+/* ===== IMAGE ===== */
+.snake-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ddd;
+}
+
+/* ===== INFO ===== */
+.info .intro {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+/* ===== DETAILS LIST ===== */
+.details {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.details li {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.details li span {
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+/* ===== WARNING ===== */
+.warning {
+  background: #fff7f7;
+  border-left: 4px solid #ef4444;
+  padding: 1rem;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.danger {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+/* ===== LINKS ===== */
+.warning a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.warning a:hover {
+  text-decoration: underline;
+}
